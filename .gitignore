@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+velox.aof
+velox.snapshot.json
